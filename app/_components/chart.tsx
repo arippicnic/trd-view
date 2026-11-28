@@ -11,7 +11,7 @@ export default function Chart({ id, symbol }: TProps) {
   const srciptData = `new TradingView.widget({
       "autosize": true,
       "symbol": "${symbol}",
-      "interval": "1D",
+      "interval": "1W",
       "timezone": "Asia/Jakarta",
       "theme": "dark",
       "style": "1",
